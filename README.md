@@ -1,7 +1,7 @@
 # Hi there, I'm Muhammad Ghayoor Ali 👋 
 ### Full-Stack Web Developer | PHP Specialist | Based in Frankfurt, Germany 🇩🇪
 
-I am a result-oriented Developer specializing in building robust, scalable web applications and e-commerce solutions. I am committed to **Clean Code** and **Domain-Driven Design (DDD)** to create maintainable software.
+I am a results-oriented developer specializing in building robust, scalable web applications and e-commerce solutions. I am committed to **Clean Code** and **Domain-Driven Design (DDD)** to create maintainable software.
 
 ---
 
@@ -35,11 +35,6 @@ I am a result-oriented Developer specializing in building robust, scalable web a
 - **Code Quality:** Strong advocate for **Code Reviews**, **Pair Programming**, and **Clean Code Practices**.
 - **Architecture:** Applying **Domain-Driven Design (DDD)** to manage complex business logic.
 - **CI/CD:** Automating workflows using GitHub Actions for seamless deployment.
-
----
-
-### 📊 GitHub Stats
-![Your GitHub Stats](https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME_HERE&show_icons=true&theme=tokyonight)
 
 ---
 
