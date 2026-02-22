@@ -30,6 +30,11 @@ I am a results-oriented developer specializing in building robust, scalable web 
 
 ---
 
+### 📂 Projects
+👉 [View my full project portfolio](https://github.com/GhayoorAli/portfolio)
+
+---
+
 ### 🧠 Methodologies & Best Practices
 - **Agile/Scrum:** Experienced in working within cross-functional teams and sprint cycles.
 - **Code Quality:** Strong advocate for **Code Reviews**, **Pair Programming**, and **Clean Code Practices**.
