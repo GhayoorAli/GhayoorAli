@@ -14,16 +14,6 @@ Committed to **Clean Code**, **SOLID Principles**, and writing software that's a
 
 ### 🚀 Technical Expertise
 
-**Backend Development:**
-
-![Node.js](https://img.shields.io/badge/node.js-%23339933.svg?style=for-the-badge&logo=nodedotjs&logoColor=white)
-![PHP](https://img.shields.io/badge/php-%23777BB4.svg?style=for-the-badge&logo=php&logoColor=white)
-![Laravel](https://img.shields.io/badge/laravel-%23FF2D20.svg?style=for-the-badge&logo=laravel&logoColor=white)
-![Symfony](https://img.shields.io/badge/symfony-%23000000.svg?style=for-the-badge&logo=symfony&logoColor=white)
-![WordPress](https://img.shields.io/badge/wordpress-%2321759b.svg?style=for-the-badge&logo=wordpress&logoColor=white)
-
-> **Core Focus:** Object-Oriented Programming (OOP), RESTful, SOAP API design, Domain-Driven Design (DDD)
-
 **Frontend Development:**
 
 ![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white)
@@ -37,6 +27,16 @@ Committed to **Clean Code**, **SOLID Principles**, and writing software that's a
 ![Tailwind CSS](https://img.shields.io/badge/tailwindcss-%2338B2AC.svg?style=for-the-badge&logo=tailwind-css&logoColor=white)
 ![Framer Motion](https://img.shields.io/badge/framer%20motion-%230055FF.svg?style=for-the-badge&logo=framer&logoColor=white)
 ![Sass](https://img.shields.io/badge/sass-%23CC6699.svg?style=for-the-badge&logo=sass&logoColor=white)
+
+**Backend Development:**
+
+![Node.js](https://img.shields.io/badge/node.js-%23339933.svg?style=for-the-badge&logo=nodedotjs&logoColor=white)
+![PHP](https://img.shields.io/badge/php-%23777BB4.svg?style=for-the-badge&logo=php&logoColor=white)
+![Laravel](https://img.shields.io/badge/laravel-%23FF2D20.svg?style=for-the-badge&logo=laravel&logoColor=white)
+![Symfony](https://img.shields.io/badge/symfony-%23000000.svg?style=for-the-badge&logo=symfony&logoColor=white)
+![WordPress](https://img.shields.io/badge/wordpress-%2321759b.svg?style=for-the-badge&logo=wordpress&logoColor=white)
+
+> **Core Focus:** Object-Oriented Programming (OOP), RESTful, SOAP API design, Domain-Driven Design (DDD)
 
 **Databases:**
 
@@ -56,7 +56,7 @@ Committed to **Clean Code**, **SOLID Principles**, and writing software that's a
 
 **APIs & Data Formats:**
 
-![REST & SOAP API](https://img.shields.io/badge/rest%20api-%2385EA2D.svg?style=for-the-badge&logo=openapiinitiative&logoColor=black)
+![REST API](https://img.shields.io/badge/rest%20api-%2385EA2D.svg?style=for-the-badge&logo=openapiinitiative&logoColor=black)
 ![JSON](https://img.shields.io/badge/json-%23000000.svg?style=for-the-badge&logo=json&logoColor=white)
 ![XML](https://img.shields.io/badge/xml-%230060AC.svg?style=for-the-badge&logoColor=white)
 ![YAML](https://img.shields.io/badge/yaml-%23CB171E.svg?style=for-the-badge&logo=yaml&logoColor=white)
