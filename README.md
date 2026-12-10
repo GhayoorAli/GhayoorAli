@@ -3,7 +3,7 @@
 ### Full Stack Developer — Modern Frontend & Scalable Backend | Germany 🇩🇪
 
 **🎨 Frontend:** React · Next.js · Vue.js · TypeScript · Tailwind CSS · Framer Motion
-**⚙️ Backend:** Node.js · Laravel · Symfony · WordPress · PHP
+**⚙️ Backend:** Node.js · .Net · Laravel · Symfony · WordPress · PHP
 **🤖 AI:** OpenAI API · Gemini API
 
 I'm a developer who is equally at home on both sides of the stack. On the frontend, I build fast, responsive and accessible interfaces with React, Next.js and Vue.js. On the backend, I design clean REST APIs and business logic with Node.js, Laravel and Symfony, and build custom WordPress solutions. I also integrate AI features into products using the OpenAI and Gemini APIs.
