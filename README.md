@@ -3,10 +3,10 @@
 ### Full Stack Developer — Modern Frontend & Scalable Backend | Germany 🇩🇪
 
 **🎨 Frontend:** React · Next.js · Vue.js · TypeScript · Tailwind CSS · Framer Motion
-**⚙️ Backend:** Node.js · .Net · Laravel · Symfony · WordPress · PHP
+**⚙️ Backend:** C# · .NET · ASP.NET Core · EF Core · Node.js · Laravel · Symfony · WordPress · PHP
 **🤖 AI:** OpenAI API · Gemini API
 
-I'm a developer who is equally at home on both sides of the stack. On the frontend, I build fast, responsive and accessible interfaces with React, Next.js and Vue.js. On the backend, I design clean REST APIs and business logic with Node.js, Laravel and Symfony, and build custom WordPress solutions. I also integrate AI features into products using the OpenAI and Gemini APIs.
+I'm a developer who is equally at home on both sides of the stack. On the frontend, I build fast, responsive and accessible interfaces with React, Next.js and Vue.js. On the backend, I design clean REST APIs and business logic with C#/ASP.NET Core, Node.js, Laravel and Symfony, work with relational data through Entity Framework Core, and build custom WordPress solutions. I also integrate AI features into products using the OpenAI and Gemini APIs.
 
 Committed to **Clean Code**, **SOLID Principles**, and writing software that's actually maintainable, not just functional.
 
@@ -30,6 +30,10 @@ Committed to **Clean Code**, **SOLID Principles**, and writing software that's a
 
 **Backend Development:**
 
+![C#](https://img.shields.io/badge/c%23-%23239120.svg?style=for-the-badge&logo=csharp&logoColor=white)
+![.NET](https://img.shields.io/badge/.NET-%23512BD4.svg?style=for-the-badge&logo=dotnet&logoColor=white)
+![ASP.NET Core](https://img.shields.io/badge/asp.net%20core-%23512BD4.svg?style=for-the-badge&logo=dotnet&logoColor=white)
+![Entity Framework Core](https://img.shields.io/badge/ef%20core-%23512BD4.svg?style=for-the-badge&logo=dotnet&logoColor=white)
 ![Node.js](https://img.shields.io/badge/node.js-%23339933.svg?style=for-the-badge&logo=nodedotjs&logoColor=white)
 ![PHP](https://img.shields.io/badge/php-%23777BB4.svg?style=for-the-badge&logo=php&logoColor=white)
 ![Laravel](https://img.shields.io/badge/laravel-%23FF2D20.svg?style=for-the-badge&logo=laravel&logoColor=white)
@@ -38,14 +42,17 @@ Committed to **Clean Code**, **SOLID Principles**, and writing software that's a
 
 > **Core Focus:** Object-Oriented Programming (OOP), RESTful, SOAP API design, Domain-Driven Design (DDD)
 
-**Databases:**
+**Databases & ORMs:**
 
 ![MySQL](https://img.shields.io/badge/mysql-%234479A1.svg?style=for-the-badge&logo=mysql&logoColor=white)
 ![MariaDB](https://img.shields.io/badge/mariadb-%23003545.svg?style=for-the-badge&logo=mariadb&logoColor=white)
 ![PostgreSQL](https://img.shields.io/badge/postgresql-%23316192.svg?style=for-the-badge&logo=postgresql&logoColor=white)
+![SQL Server](https://img.shields.io/badge/sql%20server-%23CC2927.svg?style=for-the-badge&logo=microsoftsqlserver&logoColor=white)
 ![MongoDB](https://img.shields.io/badge/mongodb-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white)
 ![Redis](https://img.shields.io/badge/redis-%23DD0031.svg?style=for-the-badge&logo=redis&logoColor=white)
 ![Supabase](https://img.shields.io/badge/supabase-%233ECF8E.svg?style=for-the-badge&logo=supabase&logoColor=white)
+
+> Modelling data and writing migrations with **Entity Framework Core** and Eloquent/Doctrine, plus hand-written SQL where performance matters.
 
 **AI Integration:**
 
@@ -71,6 +78,7 @@ Committed to **Clean Code**, **SOLID Principles**, and writing software that's a
 
 **Testing:**
 
+![xUnit](https://img.shields.io/badge/xunit-%235E5E5E.svg?style=for-the-badge&logo=dotnet&logoColor=white)
 ![Pest](https://img.shields.io/badge/pest-%23F28D1A.svg?style=for-the-badge&logo=pest&logoColor=white)
 ![Postman](https://img.shields.io/badge/postman-%23FF6C37.svg?style=for-the-badge&logo=postman&logoColor=white)
 
@@ -82,6 +90,7 @@ Committed to **Clean Code**, **SOLID Principles**, and writing software that's a
 ![Jira](https://img.shields.io/badge/jira-%230A0FFF.svg?style=for-the-badge&logo=jira&logoColor=white)
 ![Slack](https://img.shields.io/badge/slack-%234A154B.svg?style=for-the-badge&logo=slack&logoColor=white)
 ![Figma](https://img.shields.io/badge/figma-%23F24E1E.svg?style=for-the-badge&logo=figma&logoColor=white)
+![Rider](https://img.shields.io/badge/rider-000000.svg?style=for-the-badge&logo=rider&logoColor=white)
 ![PHPStorm](https://img.shields.io/badge/phpstorm-000000.svg?style=for-the-badge&logo=phpstorm&logoColor=white)
 ![VS Code](https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge&logo=visual-studio-code&logoColor=white)
 ![Cursor](https://img.shields.io/badge/cursor-%23000000.svg?style=for-the-badge&logo=cursor&logoColor=white)
@@ -93,7 +102,7 @@ Committed to **Clean Code**, **SOLID Principles**, and writing software that's a
 
 - **Agile/Scrum:** Experienced working within cross-functional teams and sprint cycles.
 - **Code Quality:** Strong advocate for Code Reviews, Pair Programming, and Clean Code practices.
-- **Testing:** Writing automated tests with Pest and validating APIs with Postman.
+- **Testing:** Writing automated tests with xUnit and Pest, and validating APIs with Postman.
 - **Architecture:** Applying Domain-Driven Design (DDD) to manage complex business logic.
 - **CI/CD:** Automating workflows using GitHub Actions and Docker for seamless deployment.
 - **AI-Assisted Development:** Building AI features with OpenAI & Gemini APIs, and using tools like Cursor and Claude Code to ship faster.
